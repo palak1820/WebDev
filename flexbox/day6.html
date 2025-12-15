@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+<script>
+    //create with element
+    let heading =document.createElement("h1");
+    console.log(heading);
+    // write value in html element
+    heading.innerText="hello world";
+    //set attribute
+    heading.setAttribute("id","head")
+    // append element on body
+    document.querySelector("body").append(heading)
+</script>

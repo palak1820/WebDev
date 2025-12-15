@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+
+    <style>
+        * {
+            text-align: center;
+        }
+
+        span {
+            color: red;
+        }
+
+        #root {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            /* grid-template-rows: repeat(20,800px) ; */
+            gap: 20px;
+            /* align-items: start; */
+        }
+
+        img {
+            width: 100%;
+            height: 350px;
+        }
+
+        #root>div {
+            border: 1px solid red;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 10px 15px;
+            font-size: 20px;
+        }
+
+        button:hover {
+            background-color: thistle;
+            border-radius: 20px;
+        }
+
+        @media screen and (min-width:750px) and (max-width:1200px) {
+
+            /* 750px ->1200px */
+            #root {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        input,
+        select {
+            padding: 10px 15px;
+            margin: 10px 15px;
+            font-size: 20px;
+            text-align: left;
+        }
+
+        input::placeholder {
+            color: red;
+        }
+
+        @media screen and (max-width:750px) {
+
+            #root {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Welcome to Ecomm Product Page</h1>
+
+    <a href="./product.html">Go to Product Page</a>
+
+    <div id="root">
+        <!-- Append All your Website Product over here... -->
+
+    </div>
+
+</body>
+
+</html>
+
+<script>
+    let cartArr = JSON.parse(localStorage.getItem("cart")) || []
+    displayCart(cartArr)
+
+    // 2. Display our Product
+
+    function displayCart(arr) {
+        document.querySelector("#root").innerText = ""
+        arr.forEach((el, i) => {
+
+            const box = document.createElement("div")
+
+            const image = document.createElement("img");
+            image.setAttribute("src", el.image)
+
+            const title = document.createElement("h3");
+            title.innerHTML = <span>Title</span>: ${el.title}
+
+            const description = document.createElement("h3");
+            description.innerHTML = <span>Description</span>: ${el.description}
+
+            const category = document.createElement("h3");
+            category.innerHTML = <span>Category</span>: ${el.category}
+
+            const price = document.createElement("button");
+            price.innerHTML = <span>Price</span>: ${el.price}
+
+            const rating = document.createElement("button");
+            rating.innerHTML = <span>Rating</span>: ${el.rating.rate}
+
+            const hrr = document.createElement("hr");
+
+
+            const removeCart = document.createElement("button");
+            removeCart.innerHTML = "Delete"
+
+            removeCart.addEventListener("click", function () {
+                cartArr.splice(i, 1)
+
+                localStorage.setItem("cart", JSON.stringify(cartArr))
+                displayCart(cartArr)
+                const totalAmount = cartArr.reduce((acc, el)) => {
+                    return acc + el.price
+                }
+                }
+            })
+
+            box.append(image, title, description, category, price, rating, hrr, removeCart)
+
+            document.querySelector("#root").append(box)
+        })
+    }
+
+
+
+
+
+</script>

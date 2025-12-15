@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    .box{
+        height:500px;
+        width:500px;
+        font-size:30px;
+        background-color:blue;
+    }
+    .button{
+        height: 50px;
+        width: 80px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        background-color: crimson;
+    }
+    </style>
+    <div class="box">
+
+    <h1 id="txt">happy coding</h1>
+<button id="btn" onclick="hide()">Hide</button>
+<button id="btn" onclick="show()">show</button>
+    </div>
+<script> 
+    //let num=60;
+       // let txt=document.getElementById("txt");
+        //txt.innerText=num
+       // function decrease(){
+            //num--;
+            //txt.innerText=num
+       // } 
+    function hide(){
+        document.getElementById("txt").style.display="none"
+    }
+    function show(){
+        document.getElementById("txt").style.display="block"
+    }
+</script>
+</body>
+</html>

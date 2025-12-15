@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+    <label for="name" >Name: </label>
+        <input type="text" name="name" id="name" placeholder="enter your name">
+        <br>
+        <label for="email">Email :</label>
+<input type="email" name="email" id="name" placeholder="enter your name">
+<input type="submit">
+    </form>
+
+</body>
+</html>
+<script>
+    document.querySelector("form").addEventListener("submit",getData);
+    function getData(e){
+        e.preventDefault();
+        
+        let name=document.querySelector("#name").value;
+        let email=document.querySelector("#email").value;
+        console.log(name, email);
+    }
+</script>

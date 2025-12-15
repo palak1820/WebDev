@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="num">
+    <button onclick="getOtp()">submit</button>
+</body>
+</html>
+<script>
+    function getOtp(){
+        let otp=document.querySelector("#num").ariaValueMax
+        const promise=new Promise ((res, rej) => {
+            if(otp == "1234") {
+                res("account balance 0")
+            } else {
+                rej("account safe")
+            }
+            });
+            promise 
+            .then((res) => console.log(res))
+            .catch((res) => console.log(res))
+
+        }
+    
+</script>.

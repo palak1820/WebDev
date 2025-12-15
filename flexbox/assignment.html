@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+#nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+        body{
+            background-image: url("1.jpg");
+            background-size: cover;
+        }
+        ul{
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            color: white;
+        }
+        .logo{
+            color: orange;
+        }
+        .web{
+        color: white;
+        }
+        .dev{
+            color:orange;
+
+        }
+        .course{
+            color:white;
+        }
+        button{
+            background-color: orange;
+            font:black;
+            border-radius: 6px;
+            border-color:orange;
+            justify-content: none;
+        }
+        h3{
+            color:white;
+        }
+input{
+    border-color:orange;
+}
+.main{
+    width: 100%;
+    height: 100%;
+    display:flex;
+    justify-content:space-between;
+    }
+#box1{
+    width: 50%;
+}
+#box2{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.inner-b2{
+    
+    width: 250px;
+    height: 400px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    gap: 20px;
+    border-radius: 5%;
+    padding-top: 50px;
+}
+.login{
+    width: 70%;
+    background-color: aliceblue;
+    border: none;
+    color: orange;
+    font-weight: bold;
+    height: 30px;
+}
+input{
+    border: none;
+    background-color: transparent;
+    border-bottom: 2px solid orange;
+    color: aliceblue;
+}
+::placeholder{
+    color: aliceblue;
+}
+@media(max-width:700px){
+    .main{
+        flex-direction: column;
+    }
+    #box1{
+        width: 100%;
+        font-size: 20px;
+
+    }
+}
+.button1{
+    font-size: medium;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1::before{
+    
+}
+    </style>
+</head>
+<body>
+        <div id ="nav">
+           <h1 class="logo">preRoz </h1>
+           <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Service</li>
+            <li>Design</li>
+            <li>Contact</li>
+           </ul>
+    
+           <div>
+            <input type="text" placeholder="type search">
+           <button>search</button>
+           </div>
+        </div>
+
+
+        <div  class="main">
+           <div id ="box1">
+            <h1 class="web">Web Design &</h1>
+            <h1 class="dev"> Development</h1>
+            <h1 class="course">Course</h1>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+                Sit ipsa sapiente voluptatem asperiores deserunt praesentium,<br>
+                 blanditiis temporibus dicta reprehenderit cupiditate quod, <br>
+                vel quidem omnis tempora deleniti, perferendis nam dolor eum.</h3>
+
+            <button class="Button">join us</button>
+            </div>
+
+    <div  id="box2">
+        <div class="inner-b2">
+     <button class="login">LOGIN HERE</button>
+        <input type="Email" placeholder="Enter Email Here">
+        <input type="password" placeholder="Enter Password Here">
+         <button class="Button">login</button>
+    </div>
+    </div>
+</div>
+</body>
+</html>

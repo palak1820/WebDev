@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color: black;
+    padding: 5vw;
+}
+button{
+    padding: 10px 20px;
+    background-color: transparent;
+    mix-blend-mode: difference;
+    border: 2px solid cyan;
+    color: cyan;
+    font-weight: 600;
+    transition: all linear 0.5s;
+    position: relative;
+}
+
+button::after{
+    height:100%;
+    width: 100%;
+    background-color: red;
+    position: absolute;
+    left: 0;
+    top: 0;
+    transition: all linear 0.1s;
+    z-index: -1;
+}
+
+button:hover::after{
+    width: 100%;
+}
+button:hover{
+    color: black;
+}
+

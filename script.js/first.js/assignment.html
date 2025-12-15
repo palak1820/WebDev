@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="ipl">
+    <h3 class="rcb">kohli</h3>
+    <h3>dhoni</h3>
+    <h3>rashi</h3>
+    <h3>rohit</h3>
+        <p id="d1">hardik</p>
+        <p>jade ja</p>
+        <h5 id="d1">kl</h5>
+        <h2 class="rcb">abd</h2>
+    </div>
+</body>
+</html>
+<script>
+    //class selector ---> getElementByClassName-->
+    const ele=document.getElementByIdClass("rcb");
+    console.log(ele[1].inner.HTML)
+    const ele=document.getElementByIdTagName("p")
+    console.log(ele);
+    const ele=document.querySelector(".ipl>#d1")
+    console.log(ele);
+    const ele=document.querySelectorAll(".ipl>#d1")
+    console.log(ele);
+    for(let i=0,i<ele.length,i++){
+        console.log(ele[i]);
+    }
+    for(let i=0,i<ele.length,i++){
+        console.log(ele[i]);
+    }
+    }
+</script>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="click"></button>click me"></button>
+</body>
+</html>
+<!-- you are attaching even using js one event objet is created by js an dif you  want to accses this event obj we want to pass value in event handler -->
+ <script>
+    document.querySelector("button").addEventListener("click",getData)
+    function getData(e){
+        console.log(e);
+        console.log(e.target);
+        console.log(e.target.innerText);
+        console.log(e.type);
+        console.log("hii");
+    }
+ </script>

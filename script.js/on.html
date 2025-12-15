@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+    .main{
+        height:500px;
+        width:500px;
+        font-size:30px;
+        background-color:blue;
+    }
+    .btn{
+        background-color: aqua;
+    }
+</style>
+</head>
+<body>
+    <h1 id="txt"></h1>
+    <button id="btn">click me</button>
+    <script>
+        function inc(){
+            num++;
+        document.getElementById("txt").innerText=num;
+        }
+       function dec(){
+            num--;
+        document.getElementById("txt").innerText=num;
+       }
+       let num=0
+        document.getElementById("txt").innerText=num;
+       
+
+        //function changeColor(){
+            //document.getElementById("main").style.backgroundColor="red"
+        //}
+        let btn1=document.getElementById("btn1")
+        btn.addEventListener("click",dec)
+        let btn2=document.getElementById("btn2")
+        btn.addEventListener("click",inc)
+    </script>
+</body>
+</html>
